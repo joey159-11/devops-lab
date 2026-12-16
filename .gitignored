@@ -1,0 +1,13 @@
+# رمزها و کلیدها
+*.key
+*.pem
+.env
+secret.txt
+
+# فایلهای موقت
+*.log
+*.tmp
+
+# پوشههای build
+node_modules/
+dist/
